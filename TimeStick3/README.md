@@ -15,4 +15,4 @@ You will need two V3 sticks with timing firmware, two compatible USB-C hosts run
 
 The stick's firmware determines which roles the app offers. If you only see the simulator, switch to **Hardware** and check that ISPCS identifies the attached stick.
 
-[ISPCS on the App Store](https://apps.apple.com/app/ispcs/id6803257596) · [ISPCS on Google Play](https://play.google.com/store/apps/details?id=org.ispcs.conference) · [All Time Stick generations](../README.md)
+[ISPCS on the App Store](https://apps.apple.com/app/ispcs/id6803257596) · [ISPCS on Google Play](https://play.google.com/store/apps/details?id=org.ispcs.conference) · [ISPCS on Microsoft Store](https://apps.microsoft.com/detail/9PH28VMGNL3C) · [ISPCS on Snap Store](https://snapcraft.io/ispcs) · [TimeStick Web App](https://app.time-stick.com/) · [All Time Stick generations](../README.md)
